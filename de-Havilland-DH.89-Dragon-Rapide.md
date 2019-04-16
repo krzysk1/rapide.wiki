@@ -1,1 +1,1 @@
-![](https://www.aerofly.com/community/index.php?attachment/13535-20190323115750-1-jpg/)
+![](https://www.aerofly.com/community/gallery/userImages/71/598-71606e81.jpg)
